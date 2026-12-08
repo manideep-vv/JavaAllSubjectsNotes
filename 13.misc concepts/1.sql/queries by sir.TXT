@@ -1,0 +1,456 @@
+sql cheat sheet 
+-----------------
+
+SELECT column1, column2 FROM table;
+Query data in columns column1, column2 from a table.
+
+SELECT * FROM table;
+Query all rows and columns from a table
+
+SELECT column1, column2 FROM table WHERE condition;
+Query data and filter rows using a boolean condition: =, <,<=, >, >=, <>.
+
+SELECT column1, column2 FROM table1WHERE column1[NOT] LIKE pattern; 
+Query rows using pattern matching.  Use with % or _
+
+
+SELECT column1, column2 FROM table WHERE column1 [NOT] IN value_list;
+Filters rows with values equals to those in the value_list.
+
+SELECT column1, column2 FROM table WHERE column1 BETWEEN limit1 AND limit2;
+Filters rows with values between the two limits.
+
+SELECT column1, column2 FROM table WHERE column1 IS [NOT] NULL;
+Filters NULL values.
+
+SELECT DISTINCT column1 FROM table WHERE condition;
+Returns distinct rows from a table
+
+SELECT column1, column2 FROM table WHERE rownum<n;
+Returns the first n rows.
+
+joins 
+-----------
+SELECT column1, column2 FROM table1
+INNER JOIN table2 ON condition;
+Inner join table1 and table2.
+
+
+SELECT column1, column2 FROM table1 LEFT JOIN table2 ON condition;
+Left join table1 and table2.
+
+SELECT column1, column2 FROM table1 RIGHT JOIN table2 ON condition;
+Right join table1 and table2
+
+SELECT column1, column2 FROM table1 FULL OUTER JOIN table2 ON condition;
+Full outer join table1 and table2
+
+SELECT column1, column2 FROM table1 CROSS JOIN table2;
+Cross join table1 and table2.
+Results also called as ⇒ CARTESIAN PRODUCT .
+
+
+SELECT column1, column2 FROM table1 A INNER JOIN table1 B ON condition;
+Join table1 to itself using INNER JOIN.Also called as⇒SELF JOIN
+
+order,group,agregate
+---------------------
+SELECT column1, column2 FROM table ORDER BY column1 [ASC][DESC];
+Sorts the results in ascending or descending order.
+
+SELECT column1, aggregate_function_name(column2) FROM table GROUP BY column1;
+Groups rows using an aggregate function.
+
+SELECT column1, aggregate_function_name(column2) FROM table  GROUP BY column HAVING condition;
+Filter groups using HAVING operator.
+
+AVG ⇒ Returns the average of a list.
+COUNT ⇒ Returns the number of elements of a list.
+SUM ⇒ Returns the total of a list.
+MAX ⇒ Returns the maximum value in a list.
+MIN ⇒ Returns the minimum value in a list.
+
+
+DDL - Data Definition Language DML - Data Manipulation
+-------------------------------------------
+CREATE TABLE table_name(
+ id NUMBER PRIMARY KEY,
+ column_name1 VARCHAR2 NOT NULL,
+ column_name2 DATE
+);
+Creates a new table with three columns.
+SQL Cheatsheet
+
+DROP TABLE table_name;
+Deletes table from the database
+
+ALTER TABLE table_name ADD column_name;
+Adds a new column to the table.
+
+ALTER TABLE table_name1 RENAME column_name1 TO column_name2;
+Renames column column_name1(old name) to column_name2(new name).
+
+ALTER TABLE table_name DROP COLUMN column_name;
+Removes column column_name from the table.
+
+ALTER TABLE old_table_name RENAME TO new_table_name;
+Renames a table from old_table_name to new_table_name.
+
+TRUNCATE TABLE table_name;
+Removes all data in a table
+
+----------------DML---------
+INSERT INTO table_name(column_list) VALUES (value_list);
+Inserts one record into a table.
+
+INSERT INTO table1(column_list) SELECT column_list FROM table2;
+Inserts rows from table table2 into table table1.
+Columns types must match!
+
+UPDATE table SET column1 = new_value,  column2 = new_value  /*column3, column4, ... */;
+Updates values in the column column1 and column2 for all rows.
+
+UPDATE table SET column1 = new_value,  column2 = new_value WHERE condition;
+Updates values in the column column1, column2 that match the condition.
+
+DELETE FROM table_name;
+Deletes all data in a table.
+
+DELETE FROM table_name WHERE condition;
+Deletes rows that match the condition
+
+
+constraint ,views, triggers
+--------------------------------
+CREATE TABLE table1(
+     col1 NUMBER PRIMARY KEY, -- primary key constraint
+    col2 NUMBER NOT NULL, -- NOT NULL constraint
+     FOREIGN KEY (col2) REFERENCES table2(col2),-- Foreign Key
+     col3 NUMBER,
+     UNIQUE(col3), -- UNIQUE constraint
+     CHECK (col3> 0 AND col3 >= col2) -- CHECK constraint
+);
+
+VIEWS
+------
+CREATE [TEMPORARY] VIEW view_name(col1,col2)
+AS
+SELECT col1, col2 FROM table;
+Creates a new view that consists of two columns from table t.
+
+DROP VIEW view_name; Deletes the view.
+
+TRIGGERS
+CREATE [OR ALTER] TRIGGER trigger_name BEFORE [OR AFTER] EVENT ON table_name FOR EACH ROW [OR STATEMENT]
+BEGIN
+ ...
+END;
+
+Create or modify a trigger.
+EVENT values: INSERT, UPDATE, DELETE
+
+DROP TRIGGER trigger_name;
+Deletes trigger.
+
+/************* The Complete Oracle SQL Bootcamp ****************
+ * Author  : Oracle Master Training                            *
+ * Course  : The Complete Oracle SQL Bootcamp                  *
+ * Lecture : Oracle Error Messages                             *
+ ***************************************************************/
+
+SELECT * employees;
+SELECT 1 + 'abc' FROM dual;
+SELECT 1 + 2 FROM dual;
+CREATE OR REPLACE PUBLIC SYNONYM jobs FOR hr.jobs;
+
+
+
+quote operator queries
+---------------
+2.	select  from dual;
+3.	select 'My Name is Adam' as Output from dual;
+4.	select 'I''m using quote operator in SQL statements' as Output from dual;
+5.	select q'[I'm using quote operator in SQL statements]' as Quote Operator from dual;
+6.	select q'I'm using quote operator in SQL statements' as Quote Operator from dual;
+7.	select q'dI'm using quote operator in SQL statementsd' as Quote Operator from dual;
+
+concatenation operators 
+------------------------------
+SELECT 'My Name is Alex' FROM employees;
+SELECT 'My Name is ' || first_name FROM employees;
+SELECT 'The commission percentage is ' || commission_pct AS concatenation,commission_pct FROM employees;
+SELECT first_name || ' ' || last_name AS "full name" FROM employees;
+SELECT * FROM employees;
+SELECT * FROM locations;
+SELECT street_address || ',' || city || ',' || postal_code || ',' || state_province || ',' || country_id AS "full address" 
+FROM locations
+
+
+distinct 
+--------------------
+SELECT first_name FROM employees;
+SELECT distinct first_name FROM employees;
+SELECT unique first_name FROM employees;
+SELECT distinct job_id, distinct department_id FROM employees;
+SELECT distinct job_id, department_id FROM employees;
+SELECT distinct job_id FROM employees;
+SELECT distinct job_id, department_id, first_name FROM employees;
+SELECT job_id, distinct department_id, first_name FROM employees;
+
+
+arithmetic operations
+-------
+SELECT * FROM employees;
+SELECT employee_id, salary, salary*12 as annual_salary FROM employees;
+SELECT employee_id, salary, salary+100*12 as annual_salary FROM employees;
+SELECT employee_id, salary, (salary+100)*12 as annual_salary FROM employees;
+SELECT sysdate FROM dual;
+SELECT sysdate + 4 FROM dual;
+SELECT employee_id, hire_date, hire_date+5 FROM employees;
+SELECT salary, salary*commission_pct, commission_pct FROM employees; 
+
+comparision operators
+SELECT * FROM employees;
+SELECT * FROM employees WHERE salary > 10000;
+SELECT * FROM employees WHERE salary < 10000;
+SELECT * FROM employees WHERE hire_date > '01-JUN-05';
+SELECT * FROM employees WHERE hire_date = '21-MAY-07';
+SELECT * FROM employees WHERE manager_id = 100;
+
+Between , and 
+SELECT * FROM employees WHERE salary BETWEEN 10000 AND 14000;
+SELECT * FROM employees WHERE hire_date BETWEEN '07-JUN-02' AND '29-JAN-08';
+SELECT * FROM employees WHERE hire_date BETWEEN '07-JUN-02' AND '29-JAN-05';
+
+
+SELECT * FROM employees  WHERE employee_id IN (50, 100, 65, 210)
+SELECT * FROM employees    WHERE employee_id IN (50, 100, 65, 210, 150);
+SELECT * FROM employees   WHERE first_name IN ('Steven', 'Peter', 'Adam');
+SELECT * FROM employees   WHERE first_name IN ('Steven', 'Peter', 'Adam', 'aa');
+SELECT * FROM employees   WHERE hire_date IN ('08-MAR-08', '30-JAN-05');
+
+SELECT * FROM employees;
+SELECT * FROM employees WHERE job_id = 'SA_REP';
+SELECT * FROM employees WHERE job_id LIKE 'SA_REP';
+SELECT * FROM employees WHERE job_id LIKE 'SA%';
+SELECT * FROM employees WHERE first_name LIKE 'A%';
+SELECT * FROM employees WHERE first_name LIKE '%A';
+SELECT * FROM employees WHERE first_name LIKE '%a';
+SELECT * FROM employees WHERE first_name LIKE '%a%';
+SELECT * FROM employees WHERE first_name LIKE '_r%';
+
+
+SELECT * FROM employees WHERE commission_pct = NULL; / this wont give any rec 
+SELECT * FROM employees WHERE commission_pct IS NULL;// this will give rec
+SELECT * FROM employees WHERE commission_pct IS NOT NULL;
+
+Rules of Precedence (Code Samples)
+---------------------------------
+SELECT first_name, last_name, job_id, salary FROM employees 
+WHERE (job_id = 'IT_PROG' or job_id = 'ST_CLERK') and salary > 5000;
+ 
+SELECT first_name, last_name, job_id, salary FROM employees 
+WHERE job_id = 'IT_PROG' or (job_id = 'ST_CLERK' and salary > 5000);
+ 
+SELECT first_name, last_name, job_id, salary FROM employees 
+WHERE job_id = 'IT_PROG' or job_id = 'ST_CLERK' and salary > 5000;
+ 
+SELECT first_name, last_name, department_id, salary
+FROM employees
+WHERE salary > 10000 AND department_id = 20 OR department_id = 30;
+ 
+SELECT first_name, last_name, department_id, salary
+FROM employees
+WHERE salary > 10000 AND (department_id = 20 OR department_id = 30);
+
+
+ORDER BY Clause (Code Samples)
+-----------------------------------
+SELECT * FROM employees;
+SELECT first_name, last_name, salary FROM employees ORDER BY first_name;
+SELECT first_name, last_name, salary FROM employees ORDER BY last_name;
+SELECT first_name, last_name, salary, (10*(salary/5) + 3000) - 100 NEW_SALARY
+FROM employees ORDER BY NEW_SALARY;
+SELECT first_name, last_name, salary, (10*(salary/5) + 3000) - 100 NEW_SALARY
+FROM employees ORDER BY 1;
+SELECT first_name, last_name, salary, (10*(salary/5) + 3000) - 100 NEW_SALARY
+FROM employees ORDER BY 2;
+SELECT *
+FROM employees ORDER BY 2;
+SELECT *
+FROM employees ORDER BY 5;
+SELECT *
+FROM employees ORDER BY first_name, last_name;
+SELECT *
+FROM employees ORDER BY first_name, job_id, salary;
+
+
+ASC, DESC operators
+----------------------------
+select employee_id, first_name, last_name, salary from employees order by first_name;
+select employee_id, first_name, last_name, salary from employees order by first_name asc;
+select employee_id, first_name, last_name, salary from employees order by first_name desc;
+select employee_id, first_name, last_name, salary from employees order by first_name desc, last_name;
+select employee_id, first_name, last_name, salary from employees order by first_name desc, last_name desc;
+select employee_id, first_name, last_name, salary from employees order by first_name desc, salary desc;
+select employee_id, first_name, last_name, salary s from employees order by first_name desc, s desc;
+select employee_id, first_name, last_name, salary s from employees order by 2 desc, s desc;
+select first_name, salary, commission_pct from employees order by commission_pct;
+
+
+select first_name, salary, commission_pct from employees order by commission_pct;
+select first_name, salary, commission_pct from employees order by commission_pct NULLS FIRST;
+select first_name, salary, commission_pct from employees order by commission_pct ASC NULLS FIRST;
+select first_name, salary, commission_pct from employees order by commission_pct DESC;
+select first_name, salary, commission_pct from employees order by commission_pct DESC NULLS LAST;
+
+
+pseudo col 
+-----------------
+SELECT employee_id, first_name, last_name, salary, rowid, rownum from employees;
+SELECT employee_id, first_name, last_name, salary, rowid, rownum from employees where department_id = 60;
+SELECT employee_id, first_name, last_name, salary, rowid, rownum from employees where department_id = 80;
+SELECT employee_id, first_name, last_name, salary, rowid, rownum from employees 
+       WHERE department_id = 80 and rownum <= 5 order by salary desc;
+	   
+	   
+	   
+Oracle FETCH Clause (Code Samples)
+============================================== 
+
+SELECT first_name, last_name, salary FROM employees 
+ORDER BY salary DESC
+OFFSET 1 ROW FETCH FIRST 10 ROWS ONLY;
+ 
+SELECT first_name, last_name, salary FROM employees 
+ORDER BY salary DESC
+OFFSET 1 ROW FETCH FIRST 10 ROWS WITH TIES;
+ 
+SELECT first_name, last_name, salary FROM employees 
+OFFSET 1 ROW FETCH FIRST 10 ROWS WITH TIES;
+ 
+SELECT first_name, last_name, salary FROM employees
+ORDER BY salary DESC
+FETCH FIRST 10 ROWS WITH TIES;
+ 
+SELECT first_name, last_name, salary FROM employees
+ORDER BY salary DESC
+OFFSET 5 ROW;
+ 
+SELECT first_name, last_name, salary FROM employees 
+ORDER BY salary DESC
+OFFSET 1 ROWS FETCH FIRST 10 ROWS WITH TIES;
+ 
+SELECT first_name, last_name, salary FROM employees 
+ORDER BY salary DESC
+OFFSET 1 ROWS FETCH FIRST 10 ROWS WITH TIES;
+
+What is a Substitution Variable (Code Samples)
+=====================================================
+SELECT employee_id, first_name, last_name, department_id
+FROM employees WHERE department_id = 30;
+ 
+SELECT employee_id, first_name, last_name, department_id
+FROM employees WHERE department_id = &department_no;
+ 
+SELECT employee_id, first_name, last_name, department_id
+FROM employees WHERE first_name = '&name';
+ 
+SELECT employee_id, first_name, last_name, department_id
+FROM employees WHERE first_name = &name;
+ 
+SELECT employee_id, first_name, last_name, &column_name
+FROM &table_name 
+WHERE &condition
+ORDER BY &order_by_clause;
+
+
+
+Case Conversion (LOWER, UPPER, INITCAP) Functions (Code Samples)
+========================================================
+SELECT first_name, UPPER(first_name), 
+       last_name, LOWER(last_name), 
+       email, INITCAP(email) FROM employees;
+       
+SELECT first_name, UPPER(first_name), 
+       last_name, LOWER(last_name), 
+       email, INITCAP(email) FROM employees
+WHERE job_id = 'IT_PROG';
+ 
+SELECT first_name, UPPER(first_name), 
+       last_name, LOWER(last_name), 
+       email, INITCAP(email),
+       UPPER('bmw i8')FROM employees
+WHERE job_id = 'IT_PROG';
+ 
+SELECT * FROM employees
+WHERE last_name = 'KING';
+ 
+SELECT * FROM employees
+WHERE last_name = 'king';
+ 
+SELECT * FROM employees
+WHERE LOWER(last_name) = 'king';
+ 
+SELECT * FROM employees
+WHERE UPPER(last_name) = 'KING';
+ 
+SELECT * FROM employees
+WHERE INITCAP(last_name) = 'King';
+
+
+Character Manipulation Functions (Part 1) (Code Samples)
+================================================================================================================
+ 
+SELECT first_name, SUBSTR(first_name,3,6), SUBSTR(first_name,3),
+    last_name, LENGTH(last_name)
+    FROM employees;
+SELECT CONCAT(first_name,last_name)
+    FROM employees;
+SELECT CONCAT(CONCAT(first_name,last_name),employee_id)
+    FROM employees;
+SELECT first_name || last_name || employee_id
+    FROM employees;
+SELECT INSTR('I am learning how to use functions in Oracle', 'o', 17, 3) FROM dual; 
+SELECT INSTR('I am learning how to use functions in Oracle', 'o', 1, 3) FROM dual;
+SELECT INSTR('I am learning how to use functions in Oracle', 'o', -1, 3) FROM dual;
+SELECT INSTR('I am learning how to use functions in Oracle', 'o', -1, 1) FROM dual;
+SELECT INSTR('I am learning how to use functions in Oracle', 'in', -1, 1) FROM dual;
+SELECT INSTR('I am learning how to use functions in Oracle', 'in', 1, 1) FROM dual;
+SELECT first_name,INSTR(first_name,'a') from employees;
+ 
+SELECT TRIM ('     My Name is Adam   ') trm from dual;
+SELECT TRIM (' ' FROM '     My Name is Adam   ') trm from dual;
+SELECT TRIM (BOTH ' ' FROM '     My Name is Adam   ') trm from dual;
+SELECT TRIM (LEADING ' ' FROM '     My Name is Adam   ') trm from dual;
+SELECT TRIM (TRAILING ' ' FROM '     My Name is Adam   ') trm from dual;
+SELECT TRIM (TRAILING 'm' FROM '     my Name is Adam   ') trm from dual;
+SELECT TRIM (TRAILING 'm' FROM 'my Name is Adam') trm from dual;
+SELECT TRIM (TRAILING 'm' FROM 'my Name is Adammmmm') trm from dual;
+SELECT TRIM (LEADING 'm' FROM 'my Name is Adam') trm from dual;
+SELECT TRIM (BOTH 'm' FROM 'my Name is Adam') trm from dual;
+SELECT TRIM ('m' FROM 'my Name is Adam') trm from dual;
+SELECT TRIM ('m' FROM 'my Name is Ada') trm from dual;
+SELECT TRIM (TRAILING 'm' FROM 'my Name is Ada') trm from dual;
+SELECT TRIM (TRAILING 'my' FROM 'my Name is Ada') trm from dual;
+ 
+SELECT RTRIM ('  my Name is Adam  ') trm from dual;
+SELECT LTRIM ('  my Name is Adam  ') trm from dual;
+SELECT LTRIM ('  my Name is Adam  ', 'my') trm from dual;
+SELECT LTRIM ('my Name is Adam', 'my') trm from dual;
+SELECT RTRIM ('my Name is Adam', 'my') trm from dual;
+SELECT RTRIM ('my Name is Adammmm', 'my') trm from dual;
+SELECT LTRIM ('www.mywebsite.com', 'w.') trm from dual;
+SELECT LTRIM ('234234217www.mywebsite.com', '0123456789') trm from dual;
+ 
+select first_name, replace(first_name,'a') rpl from employees;
+select first_name, replace(first_name,'a','-') rpl from employees;
+select first_name, replace(first_name,'le','-') rpl from employees;
+select first_name, replace(first_name,'und','-') rpl from employees;
+ 
+select first_name, LPAD(first_name,10,'*') pad from employees;
+select first_name, RPAD(first_name,10,'*') pad from employees;
+select first_name, RPAD(first_name,6,'*') pad from employees;
+select first_name, LPAD(first_name,6,'*') pad from employees;
+select first_name, LPAD('My name is ',20,'-') pad from employees;
+select first_name, LPAD('My name is '||last_name ,20,'-') pad from employees;

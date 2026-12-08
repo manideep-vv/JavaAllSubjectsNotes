@@ -7,6 +7,7 @@ do a video what is JWT , what is a JWT claim, how JWT is secure?, how to connect
 
 oauth, hibernate, design patterns, webflux
 
+https://www.questpond.com/java-course.php for all struts online course u can take this 2500/- learn this for ejb, servlets, angular, hib design patterns,apache cxf all java related videos 
 
 for spring mvc testing like mockmvc
 -------------

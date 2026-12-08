@@ -14,6 +14,25 @@ Ensuring that data in a table's columns adheres to predefined rules or constrain
 
 Database normalization is a crucial process in database design that aims to reduce data redundancy and improve data integrity. It involves organizing data into tables in such a way that dependencies between data are properly enforced by database integrity constraints.
 
+What is the difference between WHERE and HAVING?
+Difference between DELETE, TRUNCATE, and DROP?
+Difference between PRIMARY KEY and UNIQUE KEY?
+What is NULL? Why doesn't = NULL work?
+Difference between CHAR and VARCHAR?
+What are constraints in SQL?
+What is a foreign key?
+Difference between UNION and UNION ALL?
+Difference between DISTINCT and GROUP BY?
+What is the order of execution of an SQL query?
+What is an INNER JOIN?
+Difference between LEFT JOIN and INNER JOIN?
+What is a RIGHT JOIN?
+What is a FULL OUTER JOIN?
+What is a SELF JOIN?
+What is a CROSS JOIN?
+What happens if you join tables without a proper join condition?
+How do you find records that exist in one table but not another?
+
 prevent anamolies-  prevent error when adding removing updating data
 
 Normal Forms
@@ -85,25 +104,15 @@ in every branch if i want 1st ranker
  SQL Indexing
 
 • Query Optimization
-
 • Transactions
-
 • Isolation Levels
-
 • Hibernate Performance Tuning
-
 • Redis
-
 • Cache-Aside Pattern
-
 • Cache Invalidation
-
 • Flyway
-
 • Liquibase
-
 • Elasticsearch
-
 Plus practical database & caching scenarios.
 
 12) How would you optimize a complex SQL query causing latency?

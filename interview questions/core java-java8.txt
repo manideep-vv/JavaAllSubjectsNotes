@@ -21,6 +21,8 @@ why abstract classes allows constructor???
 1. Initializing Abstract Class Fields
 If an abstract class defines non-static fields (member variables), those fields need to be initialized when an object is created. The constructor centralizes this initialization logic so child classes don't have to duplicate it.
 
+
+
 Basic Java Programs
 
 • Number Problems

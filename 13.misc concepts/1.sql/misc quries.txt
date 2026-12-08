@@ -1,0 +1,88 @@
+select nvl(null,'any def value') from dual;
+select nvl(123,44) from dual;
+select nvl2(1,2,3) from dual;
+select nvl2(null,2,3) from dual;
+
+select user from dual ;
+
+select nullif('a','b') from dual;
+select * from scott.emp;
+select sal, rowid,rownum from scott.emp  ;
+select sal from scott.emp order by sal desc offset 1 row ;
+
+ select ename,rownum from scott.emp where rownum=2 order by sal desc  ;
+
+ select * from  (select * from scott.EMP order by sal desc) where rownum<=3;
+
+select * from SCOTT.EMP order by sal desc offset 2 rows fetch next 1 row only;
+select * from SCOTT.emp where sal in (select distinct(sal) from SCOTT.emp order by sal desc offset 1 row fetch next 1 rows only) fetch first 1 row only ;
+select * from scott.emp where mgr = null;
+
+
+select aadharnum.nextval from dual;
+
+-- create SYNONYM emp for scott.emp
+select EMPNO,ENAME  from emp union select dname,deptno from SCOTT.dept;
+
+
+select deptno from emp where ename='scott';
+
+-- synonyms
+-- create synonym dept for scott.dept; commit;
+select * from emp order by sal desc;
+
+
+select coalesce(null,null,'oracle') from dual;
+select 'mani' || null ||  'deep' as result from dual ;
+select concat('mani','deep','a','aaa') from dual;
+
+select * from emp where sal =(select distinct(sal) from emp  order by sal desc Offset 1 row fetch first 1 row only ) fetch first 1 row only;
+
+-- subqueries 
+select  * from emp;
+SELECT * from emp where deptno in (select deptno from emp where ename ='KING');
+
+select * from (select deptno,max(sal) as max_sal from emp group by deptno) where max_sal>=2850;
+
+-- joins 
+select * from emp e right outer join dept d on d.deptno=e.deptno;
+-- partition by  demo 
+select ename, deptno,sal, sum(sal) over( partition by deptno) as deptSal  from emp  ;
+select ename,  sal, deptno, row_number()   over (partition by deptno order by sal desc) as deptWiseRank from emp;
+-- window functions
+
+select * from (select   e.ename,e.sal, dense_rank() over(order by sal desc ) rank from emp e)   where rank=2 fetch first 1 row only;
+
+-- sub queries
+select ename, sal, deptno from emp ;
+select deptno, avg(sal) avg from emp group by deptno;
+select * from emp e1 where e1.sal > (select avg(sal) from emp e2 where e2.deptno=e1.deptno);
+
+-- group by 
+select deptno, max(sal) from emp group by deptno;
+
+EXPLAIN PLAN FOR SELECT * FROM scott.emp;
+  SELECT * FROM TABLE(DBMS_XPLAN.DISPLAY);
+
+select empno from emp union select deptno from dept
+select * from hr.employees
+
+-- syntaxes
+select 10+20  "sum Result"
+
+select ' Mr.''mani'  "customerName" from dual 
+select  q'[Mr.'mani]'  "customerName" from dual 
+select 'vanguard' as "compName"
+select ' the ''vanguard' as "compName"
+select q'[ the 'vanguard]' as "compName"
+
+select systimestamp as currDate
+select sysdate from dual 
+select 10+20 from hr.employees
+select sysdate from  hr.employees
+
+select distinct (sal) from emp
+
+
+
+ 

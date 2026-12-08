@@ -1,3 +1,6 @@
+
+https://github.com/sudheerj?tab=repositories contains full stack java, react, js interview questions such a overwhelming git repo
+
 # all books of packt publishers - it has code examples for java 8, spring, ....everything..
 https://github.com/PacktPublishing
 this apress contains all books source code 

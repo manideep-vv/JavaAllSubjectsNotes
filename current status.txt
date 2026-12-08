@@ -1,9 +1,4 @@
-1st → 🤰 Pregnancy & Wife's Health (most important)
-2nd → 💼 Job Switch in parallel (update resume, apply quietly)
-3rd → 🏠 Flat purchase — Month 18–24 (when everything aligns)
 
-
-my youtube channel name:- java the daily learner
 read later
 https://medium.com/@kiarash.shamaii/best-practices-for-working-with-large-datasets-in-java-spring-ac43d02b533d
 https://medium.com/@jake.page91/the-guide-to-git-i-never-had-a89048d4703a
@@ -15,8 +10,8 @@ https://learning.oreilly.com/course/java-performance-livelessons/9780133443561/
  
 always while learning anything- analyse- enduku, emiti, ela?
 
-current target -
-jdbc (https://tcsglobal.udemy.com/course/complete-jdbc-programming-part-2/) durga soft jdbc prog , spr batch ,git,
+
+
 java 8,11,completable future,Design patterns, enums, inner classes
 next target-  logger,oracle,  css, html, full & advanced java script , type script, angular, 1 cloud platform
 spring batch - 8 hours *3= 24 hours
@@ -26,183 +21,185 @@ long target- JS,Angular,react, cloud (AWS),hibernate HQL, gradle,SQL, prompt eng
 *********************************************tech for jumping job - front end tech,sql, hibernate, AWS, Design patterns*******************************
 
 
-Learning speed- to complete 1 hours syllabus i need 3 hours to understand and document + 1hr to practice
-
-
-pendi 
 santu should take pic for cts
-
-
-
-
 commit sf projects, learn cursor claude IDE udemy video 
-https://tcsglobal.udemy.com/course/the-complete-ai-coding-course-2025-cursor-ai-v0-vercel/
-https://tcsglobal.udemy.com/course/anthropic-claude-code/
-
-see https://www.youtube.com/live/AWvoMzfcqkc
+see https://www.youtube.com/live/AWvoMzfcqkc real estate videos
  
  
 read insurance docs daily 
+daily schedule- hibernate,react, sql ,type script,  claude, course ,micro services, leet code ,  
+read  tcs seperation kit docs
+redeem zeta amounts, tcs gems
+
+
+https://www.youtube.com/watch?v=ChJblzs8xmc&list=PLZN3TkYuZiuo  playlist
+
+straight 2 hr course 
+https://www.youtube.com/watch?v=O94JiAuQ9zY
+
+priorities 
+
+1) daily read 45 mins claude course for certification 
+2) daily complete 30 mins ts syllabus-- target complete ts before nov 30
+3) read js , react, ts interview questions udemy courses , react authentication 
+4) MCP servers, claude ai agents, claude certified developer course, 
+
+
+
+
 
  
-14-sept
---------------
 
-4-430 read 
-330-730 temple 
-730-815 wasted 
-845-930 kitchen work 
-930-945 yutube 
+2-dec - today  complete section 4 ts
+---------
+total 14 hours i have - atleast read 10 hours 
+3-ts , 3-js, 3-react itnerview q 
+
+1215-145 tcs works 
+
+245-515 ts 46 
+545-645 
+715-745 ts 
+
+845-915 house shop 
+915-945 ts
+
+before 515 finish till 53
 
 
- 
-17-sept 
+3-dec 
+---------
+930-10 kithcn work 
+10-130 prac 
+215- 315 ts practiced till 52 
+
+
+
+
+sujatacare@sujatamail.com.
+
+4-dec 
+2 hours movie 
+
+5-dec 
+-------
+7-8 books 
+1145-145 js 
+215-5 js iq 23min
+615-6445 streams 
+645-715 temple 
+8-930 java 25
+
+6-dec 
+---------------
+630-8 back pain sleep 
+8-830 water 
+1030-130  temple 
+130-2 financial 
+3-4 read 
+4-415 financial 
+415-515 read 
+545-7 cutting 
+7-8 in qns
+
+915- 945 read 
+
+for client interview - read design patterns
+7-dec
+------------
+345-430 read 
+730-8 health issue 
+8 -830 dp
+830-930 health search
+
+8-dec 
+------
+read this for dp https://www.youtube.com/watch?v=vHRf2CT9QkM
+https://www.youtube.com/watch?v=vap9ACtc_tU
+
+
+read interview programs ,questions
+
+
+js interview questions
+
+https://learning.oreilly.com/course/fullstack-react-with/9780137508914/ full stack react video
+
+ts penidng alomst 4.5 hours - daily complete 1- 1.5 hours syllabus []
+5th,6th- react, js interview question read, read github sudheer interview questions 
+read react authentication 
+
+follow up with tcs his --atul.khedekar@newindia.co.in
+
+
+
+
+https://www.youtube.com/watch?v=sAVki6-iRQs&list=PLGRDMO4rOGcODJeYSY08lIILkqoydQI2k react , spring boot  sample app 
+
+send files to sushmitha - respond to her
+plans-9 hours target complete claude
+total 6.5 syllabus
+5.5 hours syllabus- atleast complete 3 hours syllabus
 ----------
-1030-1045 sheet 
-
- 
- 
 
 
-
- 
-write dairy abot vera tcs swtich
- 
-
- 
+read tcs seperation kit,
+saturday publish chair video,
+helmets
+bath room brush, santoor soaps
 
 
 
 
-sai gift toys to baby
-left of from chat gpt
-done chat names- sql groupby vs partition by , professional self introduction
 
-take all payslips   
 
-What is a CTE? 
-
- What is a recursive CTE? 
-
- Difference between CTE and temporary table? 
-
- When would you use EXISTS instead of IN?
+When would you use EXISTS instead of IN?
  read spr transactions 
  
 payslips 
 
 download all form 16, payslips for all 4 years aust
 
-tag tcs leaders to give monitors 
-read ecs vs ec2
-
-write lekkalu in paper
-
- 
-
-
 take notes from chatgpt - reg oracle db,  java script , kafka, react questions 
-read txns, solid principle 
+-----------------------
+ chats done  - solid principle , sql gropu by vs parition by
+ current- prof self intro 
+read txns,
 note down reg ec2 vs eks
-learn reg creating ai agents - see oreilly videos
-https://learning.oreilly.com/live-events/-/0642572206963/0642572350932/
-
-
-
-
- Transactions & Propagation,JWT authentication
- read react interview questions
- js interview coding q, 
- learn our react project in ampf
- 
- 
- 
- 
- 
-
+Transactions & Propagation,JWT authentication
+read react interview questions
+js interview coding q, 
+learn our react project in ampf
 explain me about custom hooks , es6 features, 
 trycatch in react, react interview qq, custom hooks 
 
 
 
 
-plan 
-micro services book, hibernate code decode videos, jwt token,bulk ahead pattern
-
-
 lazy loading, eager loading, fetch type , learn build ai agents 
- 
 hib remaining interview videos 
-
-send 1000 to santu nps
 in hib read join,Expression
 read for question- what are the major issues u faced in hib 
 book santu train ticket 
- 
- 
-  
-
 read saga , decorator pattern
-
 react , loki, sql , ai 
-
 start learning  JMX
 https://www.youtube.com/watch?v=aKGYa6Y9r60&t=96s
-
-
-  
-
-
-today see abanti mail, clean photos
-
 clean reum,take kafka qns from chatgpt
 store all kafka qns 
-read 2 days news
-
  
-
-store the msgs 
-
 issues we faced- writing logic in java is waste better write that logic in db  , 
 ec2 is not receiving traffic, aws access keys
  
 
 
-how to get job 
-----------
-send resume to hr directly
-msg hiring managers on linkedin 
-msg managers of target comp
-
-
- 
-
  
 plans 
 daily clean mobile 15 mins 
 read preg book 30 mins
-
-
-
-
 resume headline only keywords
 
 add veracode, aws sec manager, 
-JIRA Servicenow Bash PythonIAMDastSastVeracodeAWS Secret ManagerVaultCyberarkElkGrafanaPrometheusFluxAnsibleAWS CloudformationTerraformGitlab CIGithub ActionsJenkinsDockerEksKubernetesGCPAzure DevOpsAWSSreDevsecopsDevOps
-
-
-tier 1, tier 2,3,4
-add projects definitely - what u did, what u used, what u achieved 
-
-  
-:
-top 5 skills DevOps,Site Reliability Engineering,Devsecops,AWS,GCP,Kubernetes,Docker,Terraform,Ansible
-
-add education , full time
-add IT skills 
-
-
-id automation AIM 
 
 all full time 
 add every thing in projects, skills used 
@@ -227,49 +224,16 @@ in linked in search with ""
 "java developer" after searching click posts 
 filter with date posted last 24 hours
 
-goto posts search for 
-"hiring java developer"
+goto posts search for "hiring java developer"
 call directly phone num , gmail 
 
-
-people keywords 
-
-2) see people tab
-
-prepare your self introduction 
-
-daily activities 
-add promethus, grafana, cloud watch 
 
  
  Java Developer with 4 years of hands-on experience in designing, developing, testing, and deploying enterprise-grade applications using Java, Spring Boot, and Microservices. 
 have experience in deploying apps into AWS, EKS
  
- 
- 
- 
-  
-plans
--------------
-do ultimatix course
-apply santu to wells fargo from abi, apply her to american airlines , explain kafka to her
-daily 15 mins clean mobile while walking 
- 
- 
-linked in hr connect
-
-Hi sandeep, I recently saw for the [Job Title] role (Ref: #[Job ID]) at [Company]. With my 9 years of experience in java, spring boot,
- I would love to connect and briefly discuss how I can add value to your team. Best, [Your Name]
-
-Hi [HR Name], I’m highly interested in the Java Developer role at [Company]. Given my expertise in backend Java  , could you refer my profile to the hiring manager or share next steps for an interview? Thank you, Manideep 
-
- 
- 
- 
-
-
-
- 
+  make videos on below 
+ -------------------
 2) RO- - each has one diff advantage, LG- stainless steel, Kent- TDS controller- 6000 yearly off3) Best epub reader -aquile
 4) best computer table in 
 5) plastic ban
@@ -338,7 +302,7 @@ adjustable tension
 
 
 summary 
-if u have back pain due to chair 
+if u have back pain due to chair  
 if u work for more than 5 hours 
 very comfortable chair with natural spine aligment 
 
