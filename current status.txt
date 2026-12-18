@@ -116,9 +116,105 @@ for client interview - read design patterns
 ------
 read this for dp https://www.youtube.com/watch?v=vHRf2CT9QkM
 https://www.youtube.com/watch?v=vap9ACtc_tU
+read this for txn mgmnt- https://www.youtube.com/watch?v=vHRf2CT9QkM
 
 
+
+
+10-dec 
+------------
+from 10-13th dec  -4 days*6 hours per day complete 24 hours syllabus udemy course
+try finishing incl sec 7
+read semaphore, cyclic barrier, fork join pool, outbox pattern
+mongo, semaphores, create ai agents
+react- use mem hook , read react interview questions , sql vs no sql
+
+12-dec
+------
 read interview programs ,questions
+3-315 sheet 
+345-515 pl 37  
+630-730 pl39
+830-930 read plsql 
+
+
+13-dec 
+-------------
+1- 230 by 2 PM comp sec 6 
+245-3 plsql 
+345-515 complete before 7PM
+615-745 pl 69
+745-815 temple 
+815-930 movie 
+
+14-dec 
+----
+1115-1215 target by 1 complete sec7
+1230-1 read 
+3-330 read 
+530-630 read
+
+
+16-dec 
+---------
+1130-12  pl 76
+1-215 pl 77
+245-345 pl 79
+6-7
+715-745 prac 
+845-930 read 
+
+17-dec
+---------
+1245-2
+315-
+
+Phaser, and BlockingQueue
+
+plans 
+1230-2 core java 
+230-530 pl sql finish cursosr 
+530-630 luggae bag saddali 
+
+
+interview focus --sql,plsql ,ai agent ,spr sec, db txn isolation, optimistic vs pess locking, react
+sql, no sql, read kafka, mongodb interview questions, react hooks, 2 phase commit in db 
+read al producer, consumer settings in kafka 
+What happens if Kafka successfully stores a message, but the producer application crashes before receiving the acknowledgement?
+what are all the design patterns in spring boot ms
+give me all properties for kafka producer , consumer 
+cyclic barrier, count down latch
+
+17-dec
+----
+330-4
+7-730 house shoping 
+830-915
+
+
+
+plan 
+130-2 bellam shopping 
+
+prakruthivanam 
+
+1) swadeshi natural prod kukatpally
+https://www.youtube.com/shorts/BSlNZNBGsf8
+
+2) green grass dryfruits tati bellam 400/- 
+https://www.youtube.com/shorts/L7UHyiYv8Cs
+conscious food amazon
+
+upload prev comp tax computation sheet
+
+
+
+just 1 hour syllbus left
+https://www.youtube.com/watch?v=LCltftLZ_W0&t=1017s
+
+
+
+
 
 
 js interview questions

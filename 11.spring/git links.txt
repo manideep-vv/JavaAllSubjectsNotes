@@ -1,3 +1,7 @@
 
+skills for spr boot 
+https://github.com/rrezartprebreza/spring-boot-skills
+https://rrezartprebreza.github.io/spring-boot-skills
+
 ken housen spring ai 
 https://github.com/kousen/AiJavaLabs/
